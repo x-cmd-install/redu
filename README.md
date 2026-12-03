@@ -37,7 +37,7 @@ Total: **3,489** lines of code across **18** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 162 · **Forks**: 9 · **Open issues**: 38 · **Contributors**: 6
+- **Stars**: 163 · **Forks**: 9 · **Open issues**: 38 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **3,489** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 1 | 1 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-02 | 1 | 2 | 0 | 0 | 0 | 3 |
-| last180d | 2026-06-04 | 1 | 4 | 0 | 1 | 0 | 9 |
-| 360d | 2025-12-06 | 2 | 10 | 0 | 1 | 2 | 15 |
-| last720d | 2024-12-11 | 6 | 24 | 1 | 8 | 8 | 64 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-04 | 1 | 1 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-04 | 1 | 2 | 0 | 0 | 0 | 3 |
+| last180d | 2026-06-06 | 1 | 4 | 0 | 1 | 0 | 9 |
+| 360d | 2025-12-08 | 2 | 10 | 0 | 1 | 2 | 15 |
+| last720d | 2024-12-13 | 6 | 24 | 1 | 8 | 8 | 64 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for redu lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:59:28Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:29:49Z._

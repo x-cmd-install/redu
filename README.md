@@ -47,12 +47,12 @@ Total: **3,489** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-05 | 1 | 1 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-05 | 1 | 2 | 0 | 0 | 0 | 3 |
-| last180d | 2026-06-07 | 1 | 4 | 0 | 1 | 0 | 9 |
-| 360d | 2025-12-09 | 2 | 10 | 0 | 1 | 2 | 15 |
-| last720d | 2024-12-14 | 6 | 24 | 1 | 8 | 8 | 64 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-06 | 1 | 1 | 0 | 0 | 0 | 2 |
+| 90d | 2026-09-06 | 1 | 2 | 0 | 0 | 0 | 3 |
+| last180d | 2026-06-08 | 1 | 4 | 0 | 1 | 0 | 9 |
+| 360d | 2025-12-10 | 2 | 10 | 0 | 1 | 2 | 15 |
+| last720d | 2024-12-15 | 6 | 24 | 1 | 8 | 8 | 64 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for redu lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:35:45Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:15:29Z._

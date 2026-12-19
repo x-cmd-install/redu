@@ -70,6 +70,18 @@
     - drdo@drdo.eu
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: redu
+  visiblename: redu
+  version: 0.2.16
+  origversion: null
+  status: newest
+  summary: ncdu for your restic repo
+  maintainers:
+    - alexfmpe@proton.me
+    - drdo@drdo.eu
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: redu
   visiblename: redu

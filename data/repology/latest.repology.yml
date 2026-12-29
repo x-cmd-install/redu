@@ -94,3 +94,27 @@
     - drdo@drdo.eu
   licenses:
     - MIT
+- repo: vaur
+  srcname: redu
+  binname: redu
+  visiblename: redu
+  version: 0.2.16
+  origversion: 0.2.16-1
+  status: newest
+  summary: ncdu for your restic repository
+  maintainers:
+    - qwjyh@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: redu-bin
+  binname: redu-bin
+  visiblename: redu-bin
+  version: 0.2.15
+  origversion: 0.2.15-1
+  status: outdated
+  summary: ncdu for your restic repository
+  maintainers:
+    - haak@aur
+  licenses:
+    - MIT
